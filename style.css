@@ -1,0 +1,181 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: yellow;
+}
+.nav{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 25px;
+}
+
+/* first section */
+
+.section1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.section1 span{
+    font-size: 25px;
+}
+
+.A{
+    width: 100px;
+    height: 100px;
+    background-color: teal;
+    animation-name: transform1;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes transform1 {
+    0%{
+        transform: skewx(20deg);
+    }
+    50%{
+        transform: skewx(-20deg);
+    }
+    100%{
+        transform: skewx(20deg);
+    }
+}
+
+/* second section */
+.section2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.section2 span{
+    font-size: 25px;
+}
+.B{
+    width: 100px;
+    height: 100px;
+    background-color: darkslategray;
+    animation-name: transform;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes transform {
+    0%{
+        transform: skewy(30deg);
+    }
+    50%{
+        transform: skewy(-30deg);
+    }
+    100%{
+        transform: skewy(30deg);
+    }
+}
+/* third section */
+.section3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+.section3 span{
+    font-size: 25px;
+}
+.C{
+    width: 100px;
+    height: 100px;
+    background-color: teal;
+    animation-name: transform2;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes transform2 {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+/* fourth section */
+.section4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 50px;
+
+}
+.d{
+    width: 100px;
+    height: 100px;
+    background-color: skyblue;
+    animation-name: scale;
+    border: 1px solid blue;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes scale {
+    0%{
+        transform: scaley(1.0);
+    }
+    50%{
+        transform: scaley(0.5);
+    }
+    100%{
+        transform: scaleY(1.0);
+    }
+}
+.d1{
+    width: 100px;
+    height: 100px;
+    background-color: maroon;
+    animation-name: scale1;
+    border: 1px solid gray;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes scale1 {
+    0%{
+        transform: scalex(1.0);
+    }
+    50%{
+        transform: scalex(0.5);
+    }
+    100%{
+        transform: scalex(1.0);
+    }
+}
+.d2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    animation-name: scale2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes scale2 {
+    0%{
+        transform: rotate(0deg);
+    }
+    50%{
+        transform: rotate(90deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+/* last section */
+.section5{
+    text-align: center;
+    font-size: 35px;
+    margin-top: 30px;
+}
